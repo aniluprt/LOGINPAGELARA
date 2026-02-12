@@ -1,0 +1,28 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===============================
+   COLOR VARIABLES
+================================ */
+:root {
+    --primary-gradient: linear-gradient(135deg, #667eea, #764ba2);
+    --primary: #667eea;
+    --secondary: #764ba2;
+    --card-bg: #ffffff;
+    --muted: #777;
+    --danger: #ff5252;
+    --success: #4caf50;
+}
+
+/* ===============================
+   GLOBAL FONT
+================================ */
+body {
+    font-family: 'Inter', sans-serif;
+}

@@ -1,0 +1,438 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===============================
+   BODY
+================================ */
+body {
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* ===============================
+   LOGIN CARD
+================================ */
+.login-wrapper {
+    background: #ffffff;
+    width: 380px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* ===============================
+   LOGO / TITLE
+================================ */
+.logo {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #764ba2;
+}
+
+/* ===============================
+   FORM ELEMENTS
+================================ */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: #555;
+    display: block;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 6px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.25);
+}
+
+/* ===============================
+   PASSWORD EYE BUTTON
+================================ */
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 45px;
+}
+
+.eye-toggle {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    color: #888;
+}
+
+.eye-toggle:hover {
+    color: #667eea;
+}
+
+/* ===============================
+   LOGIN BUTTON
+================================ */
+.login-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 13px;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-btn:hover {
+    opacity: 0.92;
+}
+
+/* ===============================
+   ERROR MESSAGE
+================================ */
+.error {
+    background: #ffe5e5;
+    color: #b00000;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 13px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+/* ===============================
+   EXTRA LINKS
+================================ */
+.extra-links {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.extra-links a {
+    color: #764ba2;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.extra-links a:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #888;
+}
+
+
+/* ===============================
+   DAshboard Styles
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===============================
+   COLOR VARIABLES (SAME AS LOGIN)
+================================ */
+:root {
+    --primary-gradient: linear-gradient(135deg, #667eea, #764ba2);
+    --primary: #667eea;
+    --secondary: #764ba2;
+    --card-bg: #ffffff;
+    --muted: #777;
+    --danger: #ff5252;
+    --success: #4caf50;
+}
+
+/* ===============================
+   BODY
+================================ */
+body {
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: var(--primary-gradient);
+    display: flex;
+    justify-content: center;
+    color: #333;
+}
+
+/* ===============================
+   APP CONTAINER
+================================ */
+.app {
+    width: 100%;
+    max-width: 420px;
+    background: #f4f6fb;
+    min-height: 100vh;
+    padding-bottom: 90px;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 16px;
+    background: var(--primary-gradient);
+    color: #fff;
+}
+
+.profile {
+    display: flex;
+    gap: 12px;
+}
+
+.profile img {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.6);
+}
+
+.profile h4 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.profile span {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+/* ===============================
+   MAP
+================================ */
+.map-wrapper {
+    position: relative;
+    margin: 16px;
+    height: 230px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+}
+
+.live {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #ff3b3b;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    z-index: 1000;
+}
+
+/* ===============================
+   SECTION TITLE
+================================ */
+.title {
+    margin: 18px 16px 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* ===============================
+   STATS
+================================ */
+.stats {
+    display: flex;
+    gap: 12px;
+    padding: 0 16px;
+}
+
+.stat-card {
+    flex: 1;
+    background: var(--card-bg);
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.stat-card p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 6px;
+}
+
+.stat-card h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--secondary);
+}
+
+.stat-card small {
+    font-size: 12px;
+    color: var(--primary);
+}
+
+/* Battery bar */
+.battery {
+    background: #e4e7f5;
+    height: 7px;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.battery span {
+    display: block;
+    height: 100%;
+    background: var(--primary-gradient);
+}
+
+/* ===============================
+   NEAREST CHARGER
+================================ */
+.nearest {
+    margin: 18px 16px;
+    padding: 16px;
+    border-radius: 18px;
+    background: var(--primary-gradient);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 12px 30px rgba(102,126,234,0.35);
+}
+
+.nearest i {
+    font-size: 26px;
+}
+
+.nearest h4 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.nearest p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* ===============================
+   HUB SECTION
+================================ */
+.section {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 16px;
+    margin-top: 10px;
+}
+
+.section h3 {
+    font-size: 17px;
+}
+
+.section a {
+    font-size: 13px;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* ===============================
+   HUB CARD
+================================ */
+.hub {
+    background: var(--card-bg);
+    margin: 12px 16px;
+    padding: 16px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.hub h4 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.hub p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.available {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--success);
+}
+
+.busy {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--danger);
+}
+
+/* ===============================
+   BOTTOM NAV
+================================ */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    border-top: 1px solid #eee;
+}
+
+.bottom-nav a {
+    font-size: 20px;
+    color: #999;
+}
+
+.bottom-nav .active {
+    color: var(--primary);
+}
